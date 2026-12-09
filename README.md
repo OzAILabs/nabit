@@ -4,7 +4,7 @@
 
 <p align="center">
   <b>Capture anything on your screen, explain it in seconds, and send it where it needs to go.</b><br>
-  Scrolling capture · Arrows, callouts and steps · Blur · Grab Text · Screen recording · One-click sharing
+  Scrolling capture · Step-by-step guides · Arrows, callouts and steps · Blur · Grab Text · Screen recording with Auto Zoom · One-click sharing
 </p>
 
 <p align="center">
@@ -38,6 +38,11 @@ highlights, stamps, text and freehand pen. Everything stays editable until you s
 
 ![Marking up a capture](images/markup.gif)
 
+### Turn a task into a step-by-step guide
+Start **Step Capture**, pick an area and just do the task. Every click takes a picture with a numbered
+step where you clicked, and the steps come out as one guide, each picture whole, ready to share. The
+markers stay editable, so you can move, resize or restyle them afterwards.
+
 ### Hide what's private
 Blur or pixelate names, emails and numbers before anyone else sees them.
 
@@ -46,9 +51,19 @@ Copy the text out of any capture. It is read on your PC, and nothing is uploaded
 
 ![Grab Text](images/grab-text.png)
 
+### Keep it in view
+**Pin** any capture to the screen: it floats above every window while you work, at its real size.
+Drag it, resize it with the wheel, make it see-through, and close it when you are done.
+
 ### Record the screen, and draw on it as you go
 Record any part of the screen with the system sound and your microphone, and draw arrows and boxes
-on the screen while you record. Trim, cut and join recordings in the Editor, save frames, or make a GIF.
+on the screen while you record. Show the keyboard shortcuts you press, so viewers can follow along.
+Trim, cut and join recordings in the Editor, save frames, or make a GIF.
+
+### Zoom in on what matters
+**Auto Zoom** moves in smoothly on every click and back out when things go quiet, so viewers always see
+what you did. Choose how far, how fast and for how long, and see the result at once. **Hide an area**
+blurs a password, a name or an address for the whole video or just part of it.
 
 ![Recording with Screen Draw](images/recording.png)
 
@@ -57,9 +72,13 @@ Arrows draw themselves, callouts type themselves and steps pop in one after anot
 
 ![Animated markup](images/animation.png)
 
+### Point things out while you present
+**Draw on Screen** puts arrows, boxes and numbered steps over anything on any display, for meetings,
+screen sharing and lessons. No recording needed.
+
 ### Send it anywhere
 Copy it and paste it into a chat or a document, drag it out of Nabit into any program, or send it to a
-file, an email or an FTP server.
+file, an email or an FTP server. Save as PNG, JPG, WebP, AVIF, PDF and more.
 
 ![A capture and a recording shared into a team chat](images/share-to-chat.png)
 
@@ -74,16 +93,18 @@ can all be set up the way you work.
 ## Private by design
 
 Nabit works on your PC. Your captures and recordings are kept in your own Library folder and are
-never sent anywhere unless you share them yourself. Text recognition runs on your PC too.
+never sent anywhere unless you share them yourself. Text recognition runs on your PC too. Nabit checks
+for a newer version only when you ask it to, or once a day if you switch that on.
 
 ## Free, with Pro for $8.99
 
-Nabit is free: capture the screen, mark it up, blur, grab text, record, and share, with no time limit
-and no watermark.
+Nabit is free: capture the screen, mark it up, blur, grab text, pin captures to the screen, record,
+and share, with no time limit and no watermark.
 
-**Nabit Pro** adds scrolling and timed captures, capture presets, the webcam, Screen Draw and pointer
-effects in recordings, the Simplify, Cut Out, Magic Wand, Smart Move and Auto-Fill tools, effects,
-animation, video editing, templates, batch export, and sharing to FTP and other programs. It is $8.99,
+**Nabit Pro** adds scrolling and timed captures, Step Capture, capture presets, the webcam, Screen Draw,
+Draw on Screen, keystrokes and pointer effects in recordings, Auto Zoom, the Simplify, Cut Out, Magic
+Wand, Smart Move and Auto-Fill tools, effects, animation, video editing (including hiding an area),
+templates, batch export, and sharing to FTP and other programs. It is $8.99,
 once, and every 1.x update is included.
 
 Every new install has all of Nabit Pro for its first 14 days. After that Nabit carries on free; Pro
@@ -113,16 +134,20 @@ The installer is a standard per-machine MSI, built for Intune, Configuration Man
 | What | Command |
 |---|---|
 | Silent install | `msiexec /i Nabit-<version>-x64.msi /qn` |
-| Silent install with a licence key for every user of the PC | `msiexec /i Nabit-<version>-x64.msi /qn LICENCEKEY="NABIT1...."` |
+| Silent install with a license key for every user of the PC | `msiexec /i Nabit-<version>-x64.msi /qn LICENSEKEY="NABIT1...."` |
 | Silent uninstall | `msiexec /x {ProductCode} /qn` |
 
-A licence key gives Nabit Pro to every user of the PC. It can also be set for a whole organisation with the registry value `LicenceKey` (string)
+A license key gives Nabit Pro to every user of the PC. It can also be set for a whole organization with the registry value `LicenceKey` (string, spelled this way)
 under `HKLM\SOFTWARE\Policies\OzAILabs\Nabit`, for example from an Intune script or Group Policy
-Preferences. Users can enter their own key in Help > Licence.
+Preferences. Users can enter their own key in Help > License.
+
+Nabit from the installer checks for updates only from Help > Check for Updates, or once a day if a
+user switches that on. To switch update checks off for everyone, set the DWORD `CheckForUpdates` to 0
+under `HKLM\SOFTWARE\Policies\OzAILabs\Nabit`.
 
 Uninstalling removes the programs and leaves each user's captures and settings.
 
-## Licence
+## License
 
 Nabit is proprietary software by OzAILabs. Its source code is not public. Third-party notices are
 in the app under Help > Third-Party Notices.
