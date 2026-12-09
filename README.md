@@ -43,6 +43,8 @@ Start **Step Capture**, pick an area and just do the task. Every click takes a p
 step where you clicked, and the steps come out as one guide, each picture whole, ready to share. The
 markers stay editable, so you can move, resize or restyle them afterwards.
 
+![A step-by-step guide made with Step Capture](images/step-guide.png)
+
 ### Hide what's private
 Blur or pixelate names, emails and numbers before anyone else sees them.
 
@@ -55,6 +57,8 @@ Copy the text out of any capture. It is read on your PC, and nothing is uploaded
 **Pin** any capture to the screen: it floats above every window while you work, at its real size.
 Drag it, resize it with the wheel, make it see-through, and close it when you are done.
 
+![A chart pinned above another window](images/pin.png)
+
 ### Record the screen, and draw on it as you go
 Record any part of the screen with the system sound and your microphone, and draw arrows and boxes
 on the screen while you record. Show the keyboard shortcuts you press, so viewers can follow along.
@@ -65,7 +69,13 @@ Trim, cut and join recordings in the Editor, save frames, or make a GIF.
 what you did. Choose how far, how fast and for how long, and see the result at once. **Hide an area**
 blurs a password, a name or an address for the whole video or just part of it.
 
+![Auto Zoom in the Editor](images/auto-zoom.png)
+
+![Names and email addresses hidden in a recording](images/hide-area.png)
+
 ![Recording with Screen Draw](images/recording.png)
+
+![The keys pressed, shown in a recording](images/keystrokes.png)
 
 ### Make your markup move
 Arrows draw themselves, callouts type themselves and steps pop in one after another. Save it as a GIF.
@@ -75,6 +85,8 @@ Arrows draw themselves, callouts type themselves and steps pop in one after anot
 ### Point things out while you present
 **Draw on Screen** puts arrows, boxes and numbered steps over anything on any display, for meetings,
 screen sharing and lessons. No recording needed.
+
+![Drawing on the screen with Draw on Screen](images/draw-on-screen.png)
 
 ### Send it anywhere
 Copy it and paste it into a chat or a document, drag it out of Nabit into any program, or send it to a
