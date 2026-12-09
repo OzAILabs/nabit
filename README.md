@@ -11,6 +11,7 @@
   <a href="https://apps.microsoft.com/detail/9PG1M2J775CJ"><b>Get it from the Microsoft Store</b></a> ·
   <a href="../../releases/latest">Download the installer</a> ·
   <a href="#features">Features</a> ·
+  <a href="FEATURES.md">Every feature</a> ·
   <a href="#free-with-pro-for-899">Free, with Pro for $8.99</a> ·
   <a href="#install">Install</a> ·
   <a href="#for-it-teams">For IT teams</a>
@@ -102,6 +103,8 @@ can all be set up the way you work.
 
 ![The Capture window](images/capture-window.png)
 
+**[See every feature, all 191 of them, and which are in Nabit Pro](FEATURES.md)**
+
 ## Private by design
 
 Nabit works on your PC. Your captures and recordings are kept in your own Library folder and are
@@ -121,6 +124,7 @@ once, and every 1.x update is included.
 
 Every new install has all of Nabit Pro for its first 14 days. After that Nabit carries on free; Pro
 features show a small **PRO** badge, and anything you made with them still opens, exports and shares.
+[Every feature](FEATURES.md) lists what is Standard and what is Pro.
 Nabit Pro is bought inside the [Microsoft Store version of Nabit](https://apps.microsoft.com/detail/9PG1M2J775CJ).
 
 ## Install
