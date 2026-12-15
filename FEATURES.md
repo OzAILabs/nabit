@@ -1,10 +1,12 @@
 # Every feature of Nabit
 
-Version 1.1. **Standard** features are in every copy of Nabit, free, with no time limit and no watermark.
+Version 2.0. **Standard** features are in every copy of Nabit, free, with no time limit and no watermark.
 **Pro** features come with [Nabit Pro](README.md#free-with-pro-for-899), a one-time add-on in the
 [Microsoft Store](https://apps.microsoft.com/detail/9PG1M2J775CJ) or a license key. Every new install has
 all of them for its first 14 days, and anything made with a Pro feature still opens, exports and shares
-without Pro.
+without Pro. **Nabit Studio** is the video editor: everything in it for 14 days from the first time it is opened,
+then with the Nabit Studio add-on, which includes Nabit Pro. Without it Studio still opens and edits every project,
+and exports samples of 60 seconds.
 
 [Back to the Nabit page](README.md)
 
@@ -282,4 +284,66 @@ without Pro.
 - Silent MSI install for Intune, Configuration Manager and Group Policy
 - Settings by policy for organizations
 
-191 features: 130 standard and 61 in Nabit Pro.
+## Nabit Studio: recording and Looks
+
+- Record for Nabit Studio: screen, webcam, microphone, computer sound and pointer kept apart in one file
+- Record one window on its own, whatever lies over it
+- A recording cut short by a crash is brought back
+- Looks: six layouts for screen and camera, finishes, backgrounds, pointer and zooms on one screen
+- Smooth pointer, pointer size and color, click rings and other click effects, highlight and spotlight
+- Edit the path of the pointer, or add a pointer to a still picture
+- Auto Zoom on clicks, as zooms you can change
+
+## Nabit Studio: timeline and canvas
+
+- Any number of tracks, with hide, lock, mute and solo
+- Split, trim, ripple trim, join, hold a frame, reverse, and speed from 10% to 1000% with the pitch kept
+- Groups, placeholders, project templates and collections kept across projects
+- Canvas in any size, with crop, rulers, guides, snapping and a title-safe area
+- Import MP4, MOV, MKV, WebM, AVI and more, pictures, sound, PDF pages and PowerPoint slides with their notes
+- Nabit's Library inside Studio: drag in a capture with its markup
+- Video from Step Capture: each step a clip with a title and a zoom
+- Edit a picture on the timeline in the Nabit Editor
+- Timeline and canvas in windows of their own, for a second monitor
+- Autosave, and unsaved work brought back after a crash
+
+## Nabit Studio: markup, titles and motion
+
+- Arrows, callouts, numbered steps, shapes, highlights, stamps and keystrokes with Nabit's styles and themes
+- Hand-drawn marks and arrows that draw themselves
+- Markup that stays on its spot when the picture zooms or moves
+- Titles, lower thirds and end cards that fit any length
+- Progress bars and timers
+- Moving backgrounds
+- Laptop, monitor, phone, tablet and browser window frames
+- Forty transitions
+- Animations, motions and motion paths
+- Blur, pixelate, spotlight, remove a color, remove or blur the background behind a person
+- Color looks, color adjustment and your own .cube color tables
+
+## Nabit Studio: sound and words
+
+- Speech to text on your PC, in 25 languages
+- Cut the video by deleting words from its transcript
+- Remove filler words and long silences
+- Captions from speech or from a script, several languages, with SRT and WebVTT files in and out
+- Animated captions in eight styles
+- Narration spoken from a script by twelve AI voices, on your PC
+- Record your voice while the video plays, with the script beside it
+- Voice isolation, noise removal, leveling and pitch
+- Lower the other tracks while somebody speaks
+- Volume lines, fades, track volume and loudness matching
+- Sound visualizers
+
+## Nabit Studio: export
+
+- MP4 in H.264 or HEVC, with presets for YouTube, Shorts, Reels and feeds
+- GIF, and sound alone as M4A, WAV or MP3
+- Web player with chapters, captions, search, quizzes and clickable clips, also as a SCORM package
+- Chapters from markers, thumbnail, title and artist inside the file
+- Watermark, loudness for publishing, and one file for each stretch between markers
+- Batch export
+- Standalone copy of a project with every file it uses
+- AI apps on your PC can help edit, if you turn that on (Model Context Protocol)
+
+238 features: 130 standard, 61 in Nabit Pro and 47 in Nabit Studio.
