@@ -1,16 +1,18 @@
 <p align="center">
-  <img src="images/banner.png" alt="Nabit: screen capture, markup and recording for Windows" width="100%">
+  <img src="images/banner.png" alt="Nabit: screen capture, markup, recording and video editing for Windows" width="100%">
 </p>
 
 <p align="center">
   <b>Capture anything on your screen, explain it in seconds, and send it where it needs to go.</b><br>
-  Scrolling capture · Step-by-step guides · Arrows, callouts and steps · Blur · Grab Text · Screen recording with Auto Zoom · One-click sharing
+  Scrolling capture · Step-by-step guides · Arrows, callouts and steps · Blur · Grab Text · Screen recording with Auto Zoom · One-click sharing<br>
+  New in 2.0: <b>Nabit Studio</b>, a full video editor
 </p>
 
 <p align="center">
   <a href="https://apps.microsoft.com/detail/9PG1M2J775CJ"><b>Get it from the Microsoft Store</b></a> ·
   <a href="../../releases/latest">Download the installer</a> ·
   <a href="#features">Features</a> ·
+  <a href="#nabit-studio">Nabit Studio</a> ·
   <a href="FEATURES.md">Every feature</a> ·
   <a href="#free-with-pro-for-899">Free, with Pro for $8.99</a> ·
   <a href="#install">Install</a> ·
@@ -103,12 +105,51 @@ can all be set up the way you work.
 
 ![The Capture window](images/capture-window.png)
 
-**[See every feature, all 191 of them, and which are in Nabit Pro](FEATURES.md)**
+**[See every feature, all 238 of them, and which are in Nabit Pro and Nabit Studio](FEATURES.md)**
+
+## Nabit Studio
+
+**New in 2.0.** A full video editor, installed with Nabit. Record with Nabit, stop, and the recording opens in Studio,
+with the screen, the webcam, the sounds and the pointer kept apart so that each can still be changed.
+
+![A tutorial being edited in Nabit Studio](images/studio.png)
+
+### A good-looking video in a minute
+**Looks** arranges the screen and the camera, puts a background behind them, calms the pointer and zooms in on the clicks.
+Export from there, or go on to the timeline.
+
+![Looks, over the Studio window](images/studio-looks.png)
+
+### Everything you need on the timeline
+Any number of tracks for video, pictures, sound, titles and markup. The arrows, callouts and numbered steps are the ones
+from the Nabit Editor. Add transitions, animation, motion paths, color looks and effects, titles, lower thirds, end cards,
+moving backgrounds, and phone, laptop and browser frames.
+
+![Ready-made titles in Nabit Studio](images/studio-titles.png)
+
+### Edit the words, and the video follows
+Studio listens on your PC and writes down what is said, in 25 languages. Delete words and the video is cut to match, take out
+every "um" and long silence together, and make captions, plain or lit up word by word.
+
+![The transcript of a video in Nabit Studio](images/studio-transcript.png)
+
+### Sound that is easy to listen to
+Take the fan and the room out of a voice, even out loud and quiet, and lower the music while somebody speaks. Or type a script
+and have one of twelve AI voices speak it.
+
+### Export it for where it goes
+MP4 for YouTube, Shorts, Reels and feeds, GIF, sound alone, or a web player with chapters, captions, search and quizzes that you
+put on your own site or in a learning system.
+
+### Bring your own AI
+An AI app on your PC can look at the project and edit it with you, through the Model Context Protocol. It is off until you
+turn it on, everything it does can be undone, and anything that reaches outside the project has a switch of its own.
 
 ## Private by design
 
 Nabit works on your PC. Your captures and recordings are kept in your own Library folder and are
-never sent anywhere unless you share them yourself. Text recognition runs on your PC too. Nabit checks
+never sent anywhere unless you share them yourself. Text recognition, speech to text and the narration voices run on your PC too;
+the two speech files are downloaded once, when you first use them and say yes. Nabit checks
 for a newer version only when you ask it to, or once a day if you switch that on.
 
 ## Free, with Pro for $8.99
@@ -120,22 +161,25 @@ and share, with no time limit and no watermark.
 Draw on Screen, keystrokes and pointer effects in recordings, Auto Zoom, the Simplify, Cut Out, Magic
 Wand, Smart Move and Auto-Fill tools, effects, animation, video editing (including hiding an area),
 templates, batch export, and sharing to FTP and other programs. It is $8.99,
-once, and every 1.x update is included.
+once, and every 2.x update is included. Pro bought with version 1 goes on working in version 2.
+
+**Nabit Studio** is $14.99, once, and includes Nabit Pro. Studio has everything for 14 days from the first time you open it.
+After that it still opens and edits every project, and exports samples: the first 60 seconds, with a mark across the picture.
 
 Every new install has all of Nabit Pro for its first 14 days. After that Nabit carries on free; Pro
 features show a small **PRO** badge, and anything you made with them still opens, exports and shares.
 [Every feature](FEATURES.md) lists what is Standard and what is Pro.
-Nabit Pro is bought inside the [Microsoft Store version of Nabit](https://apps.microsoft.com/detail/9PG1M2J775CJ).
+Nabit Pro and Nabit Studio are bought inside the [Microsoft Store version of Nabit](https://apps.microsoft.com/detail/9PG1M2J775CJ).
 
 ## Install
 
 **From the Microsoft Store (recommended):** get [Nabit Screen Capture](https://apps.microsoft.com/detail/9PG1M2J775CJ). It installs and
-updates itself, and Nabit Pro is bought right inside it.
+updates itself, and Nabit Pro and Nabit Studio are bought right inside it.
 
 **With the installer:**
 
 1. Download the latest `Nabit-<version>-x64.msi` from [Releases](../../releases/latest).
-2. Run it. Nabit and the Nabit Editor appear in the Start menu.
+2. Run it. Nabit, the Nabit Editor and Nabit Studio appear in the Start menu.
 
 The installer is not yet code-signed, so Windows SmartScreen may say it comes from an unknown
 publisher. Choose **More info**, then **Run anyway**.
@@ -160,6 +204,10 @@ Preferences. Users can enter their own key in Help > License.
 Nabit from the installer checks for updates only from Help > Check for Updates, or once a day if a
 user switches that on. To switch update checks off for everyone, set the DWORD `CheckForUpdates` to 0
 under `HKLM\SOFTWARE\Policies\OzAILabs\Nabit`.
+
+Nabit Studio reads three more values under the same key: the DWORD `StudioAssistants` set to 0 stops AI apps from connecting,
+the DWORD `StudioModelDownloads` set to 0 stops the download of the speech files (they can be installed from a folder instead), and
+the string `StudioExportFolder` names the folder every export is saved in.
 
 Uninstalling removes the programs and leaves each user's captures and settings.
 
