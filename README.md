@@ -22,7 +22,7 @@
 ---
 
 <p align="center">
-  <a href="https://ozailabs.github.io/nabit/tour.html"><img src="images/video.jpg" alt="Watch the two-minute tour of Nabit (video)" width="100%"></a>
+  <a href="https://ozailabs.github.io/nabit/tour.html"><img src="images/video.jpg" alt="Watch the film: Don't explain it. Show it. (video, four and a half minutes, with sound)" width="100%"></a>
 </p>
 
 ![The Nabit Editor with a marked-up capture](images/editor-dark.png)
