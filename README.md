@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="images/banner.png" alt="Nabit: screen capture, markup, recording and video editing for Windows" width="100%">
+  <img src="images/banner.png" alt="Nabit: screen capture and video editor for Windows" width="100%">
 </p>
 
 <p align="center">
-  <b>Capture anything on your screen, explain it in seconds, and send it where it needs to go.</b><br>
+  <b>Record your screen, edit it into a finished video, and capture and explain anything you see.</b><br>
   Scrolling capture · Step-by-step guides · Arrows, callouts and steps · Blur · Grab Text · Screen recording with Auto Zoom · One-click sharing<br>
-  New in 2.0: <b>Nabit Studio</b>, a full video editor
+  With <b>Nabit Studio</b>, a full video editor. New in 2.1: automatically lower the game or the music while you talk
 </p>
 
 <p align="center">
@@ -105,12 +105,13 @@ can all be set up the way you work.
 
 ![The Capture window](images/capture-window.png)
 
-**[See every feature, all 238 of them, and which are in Nabit Pro and Nabit Studio](FEATURES.md)**
+**[See every feature, all 240 of them, and which are in Nabit Pro and Nabit Studio](FEATURES.md)**
 
 ## Nabit Studio
 
-**New in 2.0.** A full video editor, installed with Nabit. Record with Nabit, stop, and the recording opens in Studio,
-with the screen, the webcam, the sounds and the pointer kept apart so that each can still be changed.
+A full video editor, installed with Nabit. Record with Nabit, stop, and the recording opens in Studio,
+with the screen, the webcam, the sounds and the pointer kept apart so that each can still be changed. Or click
+**Edit in Studio** under any video in the Nabit Editor.
 
 ![A tutorial being edited in Nabit Studio](images/studio.png)
 
@@ -134,7 +135,8 @@ every "um" and long silence together, and make captions, plain or lit up word by
 ![The transcript of a video in Nabit Studio](images/studio-transcript.png)
 
 ### Sound that is easy to listen to
-Take the fan and the room out of a voice, even out loud and quiet, and lower the music while somebody speaks. Or type a script
+Take the fan and the room out of a voice, and even out loud and quiet. Make the voice the main track, and the game or the music
+automatically gets quieter while someone talks. Or type a script
 and have one of twelve AI voices speak it.
 
 ### Export it for where it goes
@@ -173,7 +175,7 @@ Nabit Pro and Nabit Studio are bought inside the [Microsoft Store version of Nab
 
 ## Install
 
-**From the Microsoft Store (recommended):** get [Nabit Screen Capture](https://apps.microsoft.com/detail/9PG1M2J775CJ). It installs and
+**From the Microsoft Store (recommended):** get [Nabit Screen Capture & Video Editor](https://apps.microsoft.com/detail/9PG1M2J775CJ). It installs and
 updates itself, and Nabit Pro and Nabit Studio are bought right inside it.
 
 **With the installer:**

@@ -1,6 +1,6 @@
 # Every feature of Nabit
 
-Version 2.0. **Standard** features are in every copy of Nabit, free, with no time limit and no watermark.
+Version 2.1. **Standard** features are in every copy of Nabit, free, with no time limit and no watermark.
 **Pro** features come with [Nabit Pro](README.md#free-with-pro-for-899), a one-time add-on in the
 [Microsoft Store](https://apps.microsoft.com/detail/9PG1M2J775CJ) or a license key. Every new install has
 all of them for its first 14 days, and anything made with a Pro feature still opens, exports and shares
@@ -288,6 +288,7 @@ and exports samples of 60 seconds.
 
 - Record for Nabit Studio: screen, webcam, microphone, computer sound and pointer kept apart in one file
 - Record one window on its own, whatever lies over it
+- Edit in Studio: one click from a video in the Editor to a new project in Nabit Studio
 - A recording cut short by a crash is brought back
 - Looks: six layouts for screen and camera, finishes, backgrounds, pointer and zooms on one screen
 - Smooth pointer, pointer size and color, click rings and other click effects, highlight and spotlight
@@ -331,7 +332,8 @@ and exports samples of 60 seconds.
 - Narration spoken from a script by twelve AI voices, on your PC
 - Record your voice while the video plays, with the script beside it
 - Voice isolation, noise removal, leveling and pitch
-- Lower the other tracks while somebody speaks
+- Main track: automatically lowers the other tracks while someone talks
+- Lower the other tracks under a clip, as volume points you can change
 - Volume lines, fades, track volume and loudness matching
 - Sound visualizers
 
@@ -346,4 +348,4 @@ and exports samples of 60 seconds.
 - Standalone copy of a project with every file it uses
 - AI apps on your PC can help edit, if you turn that on (Model Context Protocol)
 
-238 features: 130 standard, 61 in Nabit Pro and 47 in Nabit Studio.
+240 features: 130 standard, 61 in Nabit Pro and 49 in Nabit Studio.
