@@ -239,6 +239,7 @@ and exports samples of 60 seconds.
 **Standard**
 
 - Library of every capture and recording, kept on your PC
+- Copy one capture or many at once, and paste them into a chat, an email or a folder
 - Search, filter by images, videos and GIFs, and sort by date, name or size
 - Tags on captures
 - Capture details and metadata
@@ -348,4 +349,4 @@ and exports samples of 60 seconds.
 - Standalone copy of a project with every file it uses
 - AI apps on your PC can help edit, if you turn that on (Model Context Protocol)
 
-240 features: 130 standard, 61 in Nabit Pro and 49 in Nabit Studio.
+241 features: 131 standard, 61 in Nabit Pro and 49 in Nabit Studio.

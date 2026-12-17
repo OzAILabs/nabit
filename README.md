@@ -93,7 +93,7 @@ screen sharing and lessons. No recording needed.
 
 ### Send it anywhere
 Copy it and paste it into a chat or a document, drag it out of Nabit into any program, or send it to a
-file, an email or an FTP server. Save as PNG, JPG, WebP, AVIF, PDF and more.
+file, an email or an FTP server. Select ten captures in the Library, and one paste puts them all into a chat. Save as PNG, JPG, WebP, AVIF, PDF and more.
 
 ![A capture and a recording shared into a team chat](images/share-to-chat.png)
 
