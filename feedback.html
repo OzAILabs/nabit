@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Send feedback about Nabit</title>
+<meta name="description" content="Report a problem, suggest something or ask a question about Nabit Screen Capture &amp; Video Editor. No account needed.">
+<style>
+  :root { color-scheme: light dark; --bg: #f6f5fc; --card: #ffffff; --text: #1d1b2e; --muted: #5d5a73; --link: #4a46d6; --rule: #e3e1f2; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #120f1f; --text: #e9e6ff; --muted: #a9a6c4; --link: #a9a4ff; --rule: #2b2745; } }
+  html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "Segoe UI", system-ui, sans-serif; line-height: 1.55; }
+  main { max-width: 640px; margin: 0 auto; padding: 40px 20px 56px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header img { width: 44px; height: 44px; }
+  h1 { font-size: 1.7rem; line-height: 1.2; margin: 0; }
+  p { margin: 8px 0; }
+  a { color: var(--link); }
+  .muted { color: var(--muted); font-size: 14px; }
+  /* The form has a light look of its own in both themes. */
+  .card { background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 20px 22px; margin: 22px 0 18px; }
+  iframe { width: 100%; border: 0; display: block; color-scheme: light; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="images/icon.png" alt="" width="44" height="44"><h1>Send feedback about Nabit</h1></header>
+  <p>Something not working? Missing something? Just a question? Write it here. You don't need an account.</p>
+  <p class="muted">Your message goes only to the maker of Nabit. It is private, and it is not a review in the Microsoft Store.</p>
+
+  <div class="card" id="form" hidden></div>
+
+  <p class="muted" id="about" hidden></p>
+  <p class="muted" id="mail">You can also write an email<span id="to"></span>.</p>
+  <p class="muted">What happens with what you send is in the <a href="privacy.html#feedback">privacy policy</a>.</p>
+</main>
+<script>
+  // The form's ID at Tally (tally.so), "Nabit feedback". Without one the page offers email only.
+  const FORM = '7XZ6bz';
+
+  // What Send Feedback in Nabit adds to the address. Anything that does not look like it is left out.
+  const asked = new URLSearchParams(location.search);
+  const take = (name, looks) => { const v = asked.get(name) || ''; return looks.test(v) ? v : ''; };
+  const about = {
+    program: take('program', /^Nabit( Editor| Studio)?$/),
+    version: take('version', /^\d{1,3}\.\d{1,3}\.\d{1,3}$/),
+    from: take('from', /^(store|website)$/),
+    windows: take('windows', /^1[01] \(\d{4,6}\)$/),
+  };
+  const words = about.program && about.version
+    ? `${about.program} ${about.version}` + (about.from ? (about.from === 'store' ? ' from the Microsoft Store' : ' from the website') : '') + (about.windows ? `, Windows ${about.windows}` : '')
+    : '';
+  if (words) {
+    const line = document.getElementById('about');
+    line.textContent = `Sent with your message, so that we know what you are using: ${words}.`;
+    line.hidden = false;
+  }
+
+  // Put together here, so that programs collecting addresses from pages do not find it.
+  const address = ['ozailabssupport', 'gmail.com'].join('@');
+  const link = document.createElement('a');
+  link.textContent = address;
+  link.href = `mailto:${address}?subject=${encodeURIComponent('Nabit feedback')}` + (words ? `&body=${encodeURIComponent(`\n\n\n(${words})`)}` : '');
+  document.getElementById('to').append(' to ', link);
+
+  if (FORM) {
+    const frame = document.createElement('iframe');
+    frame.title = 'Feedback form';
+    frame.height = 520;
+    // Tally's script adds what is in this page's own address (program, version, from, windows) by itself.
+    const plain = `https://tally.so/embed/${FORM}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`;
+    frame.dataset.tallySrc = plain;
+    const card = document.getElementById('form');
+    card.append(frame);
+    card.hidden = false;
+    const script = document.createElement('script');
+    script.src = 'https://tally.so/widgets/embed.js';
+    script.onload = () => Tally.loadEmbeds();
+    // Without the script the form still works; the details are then added here, and the form scrolls in its frame.
+    script.onerror = () => { frame.height = 760; frame.src = plain + '&' + new URLSearchParams(Object.entries(about).filter(([, value]) => value)); };
+    document.body.append(script);
+  }
+</script>
+</body>
+</html>

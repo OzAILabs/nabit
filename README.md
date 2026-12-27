@@ -16,7 +16,8 @@
   <a href="FEATURES.md">Every feature</a> ·
   <a href="#free-with-pro-for-899">Free, with Pro for $8.99</a> ·
   <a href="#install">Install</a> ·
-  <a href="#for-it-teams">For IT teams</a>
+  <a href="#for-it-teams">For IT teams</a> ·
+  <a href="https://ozailabs.github.io/nabit/feedback.html">Send feedback</a>
 </p>
 
 ---
@@ -212,6 +213,11 @@ the DWORD `StudioModelDownloads` set to 0 stops the download of the speech files
 the string `StudioExportFolder` names the folder every export is saved in.
 
 Uninstalling removes the programs and leaves each user's captures and settings.
+
+## Questions and feedback
+
+Something not working, an idea, or a question? [Send it here](https://ozailabs.github.io/nabit/feedback.html). You don't need an
+account, and your message is private.
 
 ## License
 
