@@ -217,7 +217,7 @@ Uninstalling removes the programs and leaves each user's captures and settings.
 ## Questions and feedback
 
 Something not working, an idea, or a question? [Send it here](https://ozailabs.github.io/nabit/feedback.html). You don't need an
-account, and your message is private.
+account, and your message is private. In Nabit, choose Help > Send Feedback.
 
 ## License
 
