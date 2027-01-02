@@ -14,6 +14,7 @@
   <a href="#features">Features</a> ·
   <a href="#nabit-studio">Nabit Studio</a> ·
   <a href="FEATURES.md">Every feature</a> ·
+  <a href="#whats-new">What's new</a> ·
   <a href="#free-with-pro-for-899">Free, with Pro for $8.99</a> ·
   <a href="#install">Install</a> ·
   <a href="#for-it-teams">For IT teams</a> ·
@@ -173,6 +174,17 @@ Every new install has all of Nabit Pro for its first 14 days. After that Nabit c
 features show a small **PRO** badge, and anything you made with them still opens, exports and shares.
 [Every feature](FEATURES.md) lists what is Standard and what is Pro.
 Nabit Pro and Nabit Studio are bought inside the [Microsoft Store version of Nabit](https://apps.microsoft.com/detail/9PG1M2J775CJ).
+
+## What's new
+
+**Version 2.2.2** takes better care of your work, and is faster with large captures:
+
+- Recordings are kept when Nabit is closed, the disk fills up, or the PC loses power, and captures are kept when the Library's drive is not connected.
+- Nabit Studio opens projects it used to refuse, asks before it closes during an export, and no longer lets two windows overwrite each other's work.
+- Full-screen recordings have a **Stop** button on their small bar, .mkv and .webm files no longer hold Studio up, and music stays in step.
+- Large captures with highlights or blurs, and a Library with thousands of captures, open at once.
+
+[Everything that changed, in every version](CHANGELOG.md). In Nabit it is under **Help > What's New**.
 
 ## Install
 
